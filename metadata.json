@@ -1,0 +1,6 @@
+{
+  "name": "Hayya Nata'allam! - E-LKPD Bahasa Arab Kelas VII MTs",
+  "description": "E-LKPD interaktif pembelajaran Bahasa Arab Kelas VII MTs dengan pendekatan berdiferensiasi (Low, Middle, High), 4 maharah, audio pelafalan, keyboard Arab virtual, dan latihan berbicara AI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

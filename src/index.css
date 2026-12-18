@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #FFFDF8;
+    color: #1E293B;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+/* Arabic Font Families */
+.font-arabic-cairo {
+  font-family: 'Cairo', 'Noto Naskh Arabic', sans-serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+
+.font-arabic-amiri {
+  font-family: 'Amiri', 'Noto Naskh Arabic', serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+
+.font-arabic-naskh {
+  font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+  line-height: 2.1;
+}
+
+.font-arabic-tajawal {
+  font-family: 'Tajawal', 'Noto Naskh Arabic', sans-serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+
+/* Animations for cute educational theme */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes cloudDrift {
+  0%, 100% {
+    transform: translateX(0px);
+  }
+  50% {
+    transform: translateX(18px);
+  }
+}
+
+@keyframes cloudDriftReverse {
+  0%, 100% {
+    transform: translateX(0px);
+  }
+  50% {
+    transform: translateX(-16px);
+  }
+}
+
+@keyframes bookBob {
+  0%, 100% {
+    transform: translateY(0px) rotate(-1deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(1.5deg);
+  }
+}
+
+@keyframes twinkleStar {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.9) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15) rotate(8deg);
+  }
+}
+
+@keyframes studentBlink {
+  0%, 92%, 100% {
+    transform: scaleY(1);
+  }
+  96% {
+    transform: scaleY(0.08);
+  }
+}
+
+@keyframes pencilFloat {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(-2deg);
+  }
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+@keyframes celebratePop {
+  0% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
+
+.animate-cloud-drift {
+  animation: cloudDrift 9s ease-in-out infinite;
+}
+
+.animate-cloud-drift-reverse {
+  animation: cloudDriftReverse 11s ease-in-out infinite;
+}
+
+.animate-book-bob {
+  animation: bookBob 3.8s ease-in-out infinite;
+}
+
+.animate-twinkle {
+  animation: twinkleStar 3s ease-in-out infinite;
+}
+
+.animate-pencil-float {
+  animation: pencilFloat 4.2s ease-in-out infinite;
+}
+
+.animate-page-enter {
+  animation: pageEnter 0.28s ease-out both;
+}
+
+.animate-celebrate-pop {
+  animation: celebratePop 0.35s ease-out both;
+}
+
+.animate-blink {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: studentBlink 4.2s ease-in-out infinite;
+}
+
+.animate-blink-delayed {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: studentBlink 4.8s ease-in-out 1.2s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-cloud-drift,
+  .animate-cloud-drift-reverse,
+  .animate-book-bob,
+  .animate-twinkle,
+  .animate-pencil-float,
+  .animate-page-enter,
+  .animate-celebrate-pop,
+  .animate-blink,
+  .animate-blink-delayed {
+    animation: none !important;
+  }
+}
